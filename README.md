@@ -31,7 +31,7 @@ Program açıldığında tüm özellikler kapalıdır (`00000000`). Menüde 5 se
 | 4 | Bir özelliği tersine çevir |
 | 5 | Çıkış |
 
-2, 3 ve 4 seçildiğinde program özellik listesini gösterir ve 0-7 arası bir numara ister. Her işlemden sonra güncel durum ekrana yazdırılır.
+2, 3 ve 4 seçildiğinde program özellik listesini gösterir ve 0-7 arası bir numara ister. 1 seçildiğinde veya herhangi bir işlemden sonra güncel durum aşağıdaki gibi ekrana yazdırılır:
 
 **Örnek çıktı** (Güç ve Ekran açıkken):
 ```
