@@ -61,7 +61,7 @@ def sayi_al(mesaj):  #kullanıcıdan 0-7 arası geçerli bir sayı alır
         if (sayi < 8):
             return sayi  #geçerli sayıyı geri döndürüyoruz
 
-        else: print("geçerli bir sayı giriniz")
+        else: print("geçerli bir sayı giriniz")   #rakam 8'den küçük değilse tekrar döngüye giriyor
 
 
 
