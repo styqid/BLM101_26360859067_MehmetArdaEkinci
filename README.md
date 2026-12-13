@@ -25,7 +25,7 @@ Program açıldığında tüm özellikler kapalıdır (`00000000`). Menüde 5 se
 
 | Seçenek | İşlem |
 |---|---|
-| 1 | Durumları gör: ikilik değer, bit tablosu ve açık özelliklerin listesi |
+| 1 | Durumları gör |
 | 2 | Bir özelliği aç |
 | 3 | Bir özelliği kapat |
 | 4 | Bir özelliği tersine çevir |
