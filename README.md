@@ -11,7 +11,7 @@
 Bu projede 8 farklı cihaz özelliğinin (güç, Wi-Fi, Bluetooth, kamera vb.) açık/kapalı durumu tek bir 8 bitlik tamsayıda tutulur. Her bit bir özelliği temsil eder: 1 açık, 0 kapalı demektir. Özellikler bitwise işlemlerle (OR, AND, NOT, XOR) ve maskeleme tekniğiyle açılıp kapatılır. Bu yapı, işlemcilerdeki bayrak yazmaçlarının(status register) çalışma mantığının basit bir modelidir.
 
 ## Kurulum ve Çalıştırma
-- **Gereken Python sürümü:** Python 3.x (3.12 ile test edildi)
+- **Gereken Python sürümü:** Python 3.10+ (3.12 ile test edildi)
 - Ek kütüphane gerekmez.
 
 Repo klasöründe terminal açıp şu komutu çalıştırın:
