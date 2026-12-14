@@ -52,7 +52,7 @@ def sayi_al(mesaj):  #kullanıcıdan 0-7 arası geçerli bir sayı alır
         for i in range(8):  # özellik listesini numaralarıyla ekrana yazdırıyoruz
             print(i, ":", ozellikler[i])
 
-        sayi = input(mesaj)    #kullanıcıdan işlem numarasını alıyoruz
+        sayi = input(mesaj)    #kullanıcıdan özellik numarasını alıyoruz
         if (sayi.isdigit() == False):    # gerçekten rakam girilmiş mi onu kontrol ediyoruz
             print("\ngeçerli bir sayı giriniz\n") 
             continue    #eğer rakam girmediyse döngü başa dönüyor
